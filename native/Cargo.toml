@@ -20,7 +20,7 @@ ff-zeroize = "0.6"
 hkdf = "0.8"
 neon = "0.10.1"
 pairing-plus = "0.19"
-rand = "0.7"
+rand = "0.9"
 sha2 = "0.8"
 
 [dev-dependencies]
